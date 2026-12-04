@@ -1,0 +1,15 @@
+/workspaces/WebTraining/Lab3MargauxR/bin/Debug/net10.0/Lab3MargauxR
+/workspaces/WebTraining/Lab3MargauxR/bin/Debug/net10.0/Lab3MargauxR.deps.json
+/workspaces/WebTraining/Lab3MargauxR/bin/Debug/net10.0/Lab3MargauxR.runtimeconfig.json
+/workspaces/WebTraining/Lab3MargauxR/bin/Debug/net10.0/Lab3MargauxR.dll
+/workspaces/WebTraining/Lab3MargauxR/bin/Debug/net10.0/Lab3MargauxR.pdb
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/Lab3MargauxR.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/Lab3MargauxR.AssemblyInfoInputs.cache
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/Lab3MargauxR.AssemblyInfo.cs
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/Lab3MargauxR.csproj.CoreCompileInputs.cache
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/Lab3MargauxR.sourcelink.json
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/Lab3MargauxR.dll
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/refint/Lab3MargauxR.dll
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/Lab3MargauxR.pdb
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/Lab3MargauxR.genruntimeconfig.cache
+/workspaces/WebTraining/Lab3MargauxR/obj/Debug/net10.0/ref/Lab3MargauxR.dll

@@ -1,0 +1,15 @@
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/bin/Debug/net10.0/Lab3Topic1MargauxReijnen
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/bin/Debug/net10.0/Lab3Topic1MargauxReijnen.deps.json
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/bin/Debug/net10.0/Lab3Topic1MargauxReijnen.runtimeconfig.json
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/bin/Debug/net10.0/Lab3Topic1MargauxReijnen.dll
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/bin/Debug/net10.0/Lab3Topic1MargauxReijnen.pdb
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/Lab3Topic1MargauxReijnen.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/Lab3Topic1MargauxReijnen.AssemblyInfoInputs.cache
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/Lab3Topic1MargauxReijnen.AssemblyInfo.cs
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/Lab3Topic1MargauxReijnen.csproj.CoreCompileInputs.cache
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/Lab3Topic1MargauxReijnen.sourcelink.json
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/Lab3Topic1MargauxReijnen.dll
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/refint/Lab3Topic1MargauxReijnen.dll
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/Lab3Topic1MargauxReijnen.pdb
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/Lab3Topic1MargauxReijnen.genruntimeconfig.cache
+/workspaces/WebTraining/Lab3Topic1MargauxReijnen/obj/Debug/net10.0/ref/Lab3Topic1MargauxReijnen.dll
